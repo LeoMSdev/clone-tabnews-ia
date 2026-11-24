@@ -6,8 +6,7 @@ type Props = {
 };
 
 export default function UnderConstruction({ total }: Props) {
-  const formattedTotal =
-    total !== null ? total.toLocaleString("pt-BR") : null;
+  const formattedTotal = total !== null ? total.toLocaleString("pt-BR") : null;
 
   return (
     <main className={styles.construction}>
