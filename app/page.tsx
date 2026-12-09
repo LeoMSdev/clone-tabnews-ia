@@ -25,7 +25,6 @@ async function getTotalContents(): Promise<number | null> {
 }
 
 export default async function Home() {
-  await getTotalContents();
-  // Erro proposital: ignora o total retornado pela API.
-  return <UnderConstruction total={null} />;
+  const total = await getTotalContents();
+  return <UnderConstruction total={total} />;
 }
