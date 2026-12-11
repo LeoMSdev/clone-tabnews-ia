@@ -4,3 +4,4 @@ node_modules
 # Variáveis de ambiente (credenciais locais)
 .env*
 !.env.example
+!.env.development
