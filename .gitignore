@@ -1,2 +1,6 @@
 node_modules
 .next
+
+# Variáveis de ambiente (credenciais locais)
+.env*
+!.env.example
