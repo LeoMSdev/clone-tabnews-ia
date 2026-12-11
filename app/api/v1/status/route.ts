@@ -24,8 +24,7 @@ export async function GET() {
     return NextResponse.json({
       updated_at: new Date().toISOString(),
       database: {
-        // ERRO INTENCIONAL: versão fixa e incorreta para validar o check de testes.
-        version: "PostgreSQL 14.0 (versão incorreta de propósito)",
+        version: database.version,
         max_connections: database.max_connections,
         open_connections: database.open_connections,
       },
