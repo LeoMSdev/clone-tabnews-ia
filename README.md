@@ -12,7 +12,7 @@ docker compose down          # para o banco (os dados são mantidos no volume)
 docker compose logs -f       # acompanha os logs
 ```
 
-O Next.js carrega `.env.development` automaticamente em `npm run dev`, disponibilizando `DATABASE_URL` para a aplicação.
+O Next.js carrega `.env.development` automaticamente em `npm run dev`. A aplicação usa `DATABASE_URL` quando ela existe (por exemplo, a URL do Neon configurada no Preview da Vercel, com SSL habilitado); sem ela, monta a conexão a partir de `POSTGRES_USER`, `POSTGRES_PASSWORD`, `POSTGRES_DB`, `POSTGRES_HOST` e `POSTGRES_PORT`. Conexões com `sslmode=disable` ou para `localhost` não usam TLS.
 
 ## Rotas
 
